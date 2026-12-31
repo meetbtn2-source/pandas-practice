@@ -1,8 +1,6 @@
 
-
-Data analysis practice using Python and pandas.
-
 Topics:
+
 - Reading CSV
 - Filtering
 - Sorting
@@ -10,3 +8,7 @@ Topics:
 - Data cleaning
 - Missing values
 - Duplicates
+- Charts with matplotlib
+- Bar chart
+- Line chart
+- Histogram
