@@ -1,5 +1,5 @@
 
-Topics:
+## Topics Covered
 
 - Reading CSV
 - Filtering
@@ -12,3 +12,8 @@ Topics:
 - Bar chart
 - Line chart
 - Histogram
+- Merge
+- Pivot table
+- Datetime
+- String
+- Apply
